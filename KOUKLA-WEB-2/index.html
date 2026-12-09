@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koukla Beauty Concept Store • Βόλος</title>
+  <meta name="description" content="Koukla Beauty Concept Store — Τοπάλη 83, Κέντρο Βόλου. Manicure, Pedicure, BIAB, Brows, Lashes &amp; Makeup." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a href="#" class="brand">
+        <span class="brand-title">KOUKLA</span>
+        <span class="brand-sub">BEAUTY CONCEPT STORE</span>
+      </a>
+      <div class="topbar-right">
+        <span class="status-badge" id="statusPill">
+          <span class="dot"></span>
+          <span id="statusText">Ανοιχτά τώρα</span>
+        </span>
+        <button class="pill-btn pill-light" data-open-booking="Manicure Ημιμόνιμο">Ραντεβού</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-kicker">ΤΟΠΑΛΗ 83 • ΚΕΝΤΡΟ ΒΟΛΟΥ</p>
+        <h1>Σύγχρονη φροντίδα ομορφιάς με έμφαση στη λεπτομέρεια.</h1>
+        <p class="hero-sub">
+          Manicure, Pedicure, BIAB, Brows, Lashes &amp; επαγγελματικό μακιγιάζ σε έναν ζεστό, πολυτελή χώρο στο κέντρο του Βόλου.
+        </p>
+        <div class="hero-cta">
+          <button class="pill-btn pill-dark" data-open-booking="Manicure Ημιμόνιμο">Κλείσε Ραντεβού</button>
+          <a href="tel:+302421024138" class="pill-btn pill-glass">24210 24138</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <article class="feature-card">
+        <p class="feature-tag"><span>01</span> / Υγιεινή &amp; Ποιότητα</p>
+        <p class="feature-desc">Πλήρης αποστείρωση &amp; κορυφαία επαγγελματικά υλικά.</p>
+      </article>
+      <article class="feature-card">
+        <p class="feature-tag"><span>02</span> / Ολοκληρωμένο Concept</p>
+        <p class="feature-desc">Από natural BIAB μέχρι Brows &amp; Lashes σε μία επίσκεψη.</p>
+      </article>
+    </section>
+
+    <section class="menu-section" id="services">
+      <p class="section-label">ΥΠΗΡΕΣΙΕΣ • ΕΠΙΛΟΓΕΣ ΠΕΡΙΠΟΙΗΣΗΣ</p>
+
+      <div class="category-pills" role="tablist" aria-label="Κατηγορίες υπηρεσιών">
+        <button class="cat-pill active" data-category="nails">Νύχια</button>
+        <button class="cat-pill" data-category="brows">Brows &amp; Lashes</button>
+        <button class="cat-pill" data-category="beauty">Makeup &amp; Αποτρίχωση</button>
+      </div>
+
+      <div class="service-cards" id="serviceList">
+        <div class="service-card" data-cat="nails">
+          <div class="service-info">
+            <div class="service-title-row">
+              <h2>Manicure Ημιμόνιμο</h2>
+              <span class="service-price">• Από €18</span>
+            </div>
+            <p>Καθαρισμός επωνυχίων, σχήμα &amp; ημιμόνιμη βαφή <span class="arrow">→</span></p>
+          </div>
+          <button class="book-pill" data-open-booking="Manicure Ημιμόνιμο">+ Κράτηση</button>
+        </div>
+
+        <div class="service-card" data-cat="nails">
+          <div class="service-info">
+            <div class="service-title-row">
+              <h2>BIAB / Φυσική Ενίσχυση</h2>
+              <span class="service-price">• Από €28</span>
+            </div>
+            <p>Φυσική αντοχή &amp; ομοιόμορφη δομή <span class="arrow">→</span></p>
+          </div>
+          <button class="book-pill" data-open-booking="BIAB / Φυσική Ενίσχυση">+ Κράτηση</button>
+        </div>
+
+        <div class="service-card" data-cat="nails">
+          <div class="service-info">
+            <div class="service-title-row">
+              <h2>Τεχνητά Νύχια (Gel / Ακρυλικό)</h2>
+              <span class="service-price">• Από €38</span>
+            </div>
+            <p>Επιμήκυνση με φόρμα &amp; minimal nail art <span class="arrow">→</span></p>
+          </div>
+          <button class="book-pill" data-open-booking="Τεχνητά Νύχια (Gel / Ακρυλικό)">+ Κράτηση</button>
+        </div>
+
+        <div class="service-card" data-cat="nails">
+          <div class="service-info">
+            <div class="service-title-row">
+              <h2>Pedicure Αισθητικό &amp; Θεραπευτικό</h2>
+              <span class="service-price">• Από €22</span>
+            </div>
+            <p>Βαθύς καθαρισμός πέλματος &amp; περιποίηση <span class="arrow">→</span></p>
+          </div>
+          <button class="book-pill" data-open-booking="Pedicure Αισθητικό & Θεραπευτικό">+ Κράτηση</button>
+        </div>
+
+        <div class="service-card hidden" data-cat="brows">
+          <div class="service-info">
+            <div class="service-title-row">
+              <h2>Brow Shaping &amp; Tint</h2>
+              <span class="service-price">• Από €15</span>
+            </div>
+            <p>Καθαρός σχεδιασμός &amp; φυσικός τόνος φρυδιών <span class="arrow">→</span></p>
+          </div>
+          <button class="book-pill" data-open-booking="Brow Shaping & Tint">+ Κράτηση</button>
+        </div>
+
+        <div class="service-card hidden" data-cat="brows">
+          <div class="service-info">
+            <div class="service-title-row">
+              <h2>Brow Lamination</h2>
+              <span class="service-price">• Από €30</span>
+            </div>
+            <p>Ανόρθωση &amp; σταθεροποίηση με θρεπτικό serum <span class="arrow">→</span></p>
+          </div>
+          <button class="book-pill" data-open-booking="Brow Lamination">+ Κράτηση</button>
+        </div>
+
+        <div class="service-card hidden" data-cat="brows">
+          <div class="service-info">
+            <div class="service-title-row">
+              <h2>Lash Lift &amp; Keratin</h2>
+              <span class="service-price">• Από €32</span>
+            </div>
+            <p>Φυσική καμπύλη &amp; βαθιά ενυδάτωση βλεφαρίδων <span class="arrow">→</span></p>
+          </div>
+          <button class="book-pill" data-open-booking="Lash Lift & Keratin">+ Κράτηση</button>
+        </div>
+
+        <div class="service-card hidden" data-cat="beauty">
+          <div class="service-info">
+            <div class="service-title-row">
+              <h2>Soft Glam &amp; Βραδινό Μακιγιάζ</h2>
+              <span class="service-price">• Από €45</span>
+            </div>
+            <p>Φωτεινή βάση &amp; εφαρμογή που διαρκεί <span class="arrow">→</span></p>
+          </div>
+          <button class="book-pill" data-open-booking="Soft Glam & Βραδινό Μακιγιάζ">+ Κράτηση</button>
+        </div>
+
+        <div class="service-card hidden" data-cat="beauty">
+          <div class="service-info">
+            <div class="service-title-row">
+              <h2>Αποτρίχωση Προσώπου &amp; Σώματος</h2>
+              <span class="service-price">• Από €12</span>
+            </div>
+            <p>Απαλή περιποίηση με κερί ή κλωστή <span class="arrow">→</span></p>
+          </div>
+          <button class="book-pill" data-open-booking="Αποτρίχωση Προσώπου & Σώματος">+ Κράτηση</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="location-bar">
+      <div class="location-pin">
+        <span class="pin-dot"></span>
+        <strong>Τοπάλη 83, Κέντρο Βόλου (382 21)</strong>
+      </div>
+      <div class="location-actions">
+        <a href="tel:+306983378165" class="mini-pill">Καλέστε μας</a>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Topali+83+Volos+38221"
+          target="_blank"
+          rel="noopener"
+          class="mini-pill"
+        >
+          Οδηγίες Google Maps
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>KOUKLA BEAUTY CONCEPT STORE • ΒΟΛΟΣ</p>
+    </footer>
+  </div>
+
+  <!-- Fresha-style Step Booking Modal -->
+  <div class="modal-backdrop hidden" id="bookingModal" aria-hidden="true">
+    <div class="modal-card fresha-modal" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+      <div class="modal-top">
+        <div>
+          <p class="modal-kicker" id="stepKicker">ΒΗΜΑ 1 ΑΠΟ 2 • ΥΠΗΡΕΣΙΑ &amp; ΗΜΕΡΑ</p>
+          <h3 id="modalHeading">Κράτηση στο Koukla</h3>
+        </div>
+        <button class="modal-close" id="closeModal" aria-label="Κλείσιμο">&times;</button>
+      </div>
+
+      <div class="stepper">
+        <span class="step-bar active" id="stepBar1"></span>
+        <span class="step-bar" id="stepBar2"></span>
+      </div>
+
+      <!-- Step 1 -->
+      <div id="step1Panel">
+        <label class="input-group">
+          <span>Επιλογή Υπηρεσίας</span>
+          <select id="serviceSelect">
+            <option value="Manicure Ημιμόνιμο|Από €18|45'">Manicure Ημιμόνιμο • Από €18 (45')</option>
+            <option value="BIAB / Φυσική Ενίσχυση|Από €28|60'">BIAB / Φυσική Ενίσχυση • Από €28 (60')</option>
+            <option value="Τεχνητά Νύχια (Gel / Ακρυλικό)|Από €38|90'">Τεχνητά Νύχια (Gel / Ακρυλικό) • Από €38 (90')</option>
+            <option value="Pedicure Αισθητικό & Θεραπευτικό|Από €22|60'">Pedicure Αισθητικό &amp; Θεραπευτικό • Από €22 (60')</option>
+            <option value="Brow Shaping & Tint|Από €15|30'">Brow Shaping &amp; Tint • Από €15 (30')</option>
+            <option value="Brow Lamination|Από €30|45'">Brow Lamination • Από €30 (45')</option>
+            <option value="Lash Lift & Keratin|Από €32|50'">Lash Lift &amp; Keratin • Από €32 (50')</option>
+            <option value="Soft Glam & Βραδινό Μακιγιάζ|Από €45|60'">Soft Glam &amp; Βραδινό Μακιγιάζ • Από €45 (60')</option>
+            <option value="Αποτρίχωση Προσώπου & Σώματος|Από €12|30'">Αποτρίχωση Προσώπου &amp; Σώματος • Από €12 (30')</option>
+          </select>
+        </label>
+
+        <div class="input-group">
+          <span>Επιλογή Ημέρας</span>
+          <div class="day-pills" id="dayPills"></div>
+        </div>
+
+        <button type="button" id="toStep2Btn" class="pill-btn pill-dark full">
+          Συνέχεια σε Ώρα &amp; Στοιχεία →
+        </button>
+      </div>
+
+      <!-- Step 2 -->
+      <div id="step2Panel" class="hidden">
+        <div class="booking-summary" id="bookingSummary"></div>
+
+        <div class="input-group">
+          <span>Διαθέσιμες Ώρες</span>
+          <div class="slot-grid" id="slotGrid"></div>
+        </div>
+
+        <form id="bookingForm" novalidate>
+          <!-- Honeypot anti-spam field -->
+          <input type="text" name="company" class="hp-field" tabindex="-1" autocomplete="off" />
+
+          <label class="input-group">
+            <span>Ονοματεπώνυμο</span>
+            <input type="text" id="clientName" name="name" placeholder="π.χ. Ελένη Παπαδοπούλου" required />
+          </label>
+
+          <label class="input-group">
+            <span>Κινητό / WhatsApp</span>
+            <input type="tel" id="clientPhone" name="phone" placeholder="π.χ. 694 000 0000" required />
+          </label>
+
+          <p class="form-error hidden" id="formError"></p>
+
+          <div class="modal-btns">
+            <button type="submit" id="submitBookingBtn" class="pill-btn pill-dark full">
+              Αποστολή Αιτήματος στο Κατάστημα
+            </button>
+            <a id="waDirectLink" href="#" target="_blank" rel="noopener" class="pill-btn pill-light full">
+              Αποστολή μέσω WhatsApp (698 337 8165)
+            </a>
+            <button type="button" id="backToStep1Btn" class="pill-btn pill-soft full">
+              ← Αλλαγή Υπηρεσίας / Ημέρας
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Step 3: Confirmation -->
+      <div id="step3Panel" class="hidden confirmation-box">
+        <p class="confirm-badge">ΑΙΤΗΜΑ ΚΡΑΤΗΣΗΣ</p>
+        <h4>Το αίτημά σας καταχωρήθηκε</h4>
+        <p class="confirm-text" id="confirmDetails"></p>
+        <button type="button" id="doneBookingBtn" class="pill-btn pill-dark full">
+          Τέλος
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
